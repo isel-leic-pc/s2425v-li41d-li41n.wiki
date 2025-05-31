@@ -18,7 +18,7 @@
 ## 2025-06-14, sábado
 
 - 10:00-11:00 - disponível, colocar número de grupo e de alunos
-- 11:00-12:00 - disponível, colocar número de grupo e de alunos
+- 11:00-12:00 - G02 48420, 51191 e 52330
 - 12:00-13:00 - disponível, colocar número de grupo e de alunos
 - 14:00-15:00 - disponível, colocar número de grupo e de alunos
 - 15:00-16:00 - disponível, colocar número de grupo e de alunos
