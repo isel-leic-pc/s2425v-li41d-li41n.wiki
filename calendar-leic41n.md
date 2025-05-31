@@ -11,7 +11,7 @@
 
 ## 2025-06-11, quarta-feira
 
-- 18:30-19:30 - G11
+- 18:30-19:30 - G11 46537, 40623, 46147
 - 19:30-20:30 - disponível, colocar número de grupo e de alunos
 - 20:30-21:30 - G10
 
