@@ -12,7 +12,7 @@
 - 10:00-11: Grupo 04 - 51423, 51620, 51838
 - 11:00-12:00 - Grupo 05 - 51624, 51807, 51808
 - 14:00-15:00 - disponível, colocar número de grupo e de alunos
-- 15:00-16:00 - disponível, colocar número de grupo e de alunos
+- 15:00-16:00 - Grupo 06, 51607, 51752 51755
 
 
 ## 2025-06-12, quinta-feira
