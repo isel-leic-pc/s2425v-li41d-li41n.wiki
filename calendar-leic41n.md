@@ -13,7 +13,7 @@
 
 - 18:30-19:30 - G11
 - 19:30-20:30 - disponível, colocar número de grupo e de alunos
-- 20:30-21:30 - disponível, colocar número de grupo e de alunos
+- 20:30-21:30 - G10
 
 ## 2025-06-14, sábado
 
