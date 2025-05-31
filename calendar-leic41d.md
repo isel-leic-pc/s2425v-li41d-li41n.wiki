@@ -20,5 +20,5 @@
 - 09:00-10:00 - disponível, colocar número de grupo e de alunos
 - 10:00-11:00 - disponível, colocar número de grupo e de alunos
 - 11:00-12:00 - disponível, colocar número de grupo e de alunos
-- 14:00-15:00 - disponível, colocar número de grupo e de alunos
-- 15:00-16:00 - 50467,51618,51766-Grupo07
+- 14:00-15:00 - 50467,51618,51766-Grupo07
+- 15:00-16:00 - disponível, colocar número de grupo e de alunos
