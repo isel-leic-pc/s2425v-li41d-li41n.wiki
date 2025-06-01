@@ -22,4 +22,4 @@
 - 12:00-13:00 - disponível, colocar número de grupo e de alunos
 - 14:00-15:00 - disponível, colocar número de grupo e de alunos
 - 15:00-16:00 - disponível, colocar número de grupo e de alunos
-- 16:00-17:00 - disponível, colocar número de grupo e de alunos
+- 16:00-17:00 - Grupo 10 LEIC41D - 51951, 51496, 51457
