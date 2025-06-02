@@ -2,7 +2,7 @@
 
 ## 2025-06-06, sexta-feira
 
-- 17:00-18:00 - disponível, colocar número de grupo e de alunos
+- 17:00-18:00 - Grupo 09 - 51745, 51440, 53241
 - 18:00-19:00 - disponível, colocar número de grupo e de alunos
 - 19:00-20:00 - disponível, colocar número de grupo e de alunos
 
