@@ -2,7 +2,7 @@
 
 ## 2025-06-07, sábado
 
-- 10:00-11:00 - disponível, colocar número de grupo e de alunos
+- 10:00-11:00 - G05 43386 49985
 - 11:00-12:00 - G09 48059
 - 12:00-13:00 - G03 48052, 48064, 48070
 - 14:00-15:00 - disponível, colocar número de grupo e de alunos
