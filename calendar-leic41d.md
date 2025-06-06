@@ -3,13 +3,13 @@
 ## 2025-06-06, sexta-feira
 
 - 17:00-18:00 - Grupo 09 - 51745, 51440, 53241
-- 18:00-19:00 - disponível, colocar número de grupo e de alunos
-- 19:00-20:00 - disponível, colocar número de grupo e de alunos
+- 18:00-19:00 - indisponível
+- 19:00-20:00 - indisponível
 
 ## 2025-06-11, quarta-feira
 
 - 09:00-10:00 - Grupo 11 - 50458, 50997
-- 10:00-11: Grupo 04 - 51423, 51620, 51838
+- 10:00-11:00 - Grupo 04 - 51423, 51620, 51838
 - 11:00-12:00 - Grupo 05 - 51624, 51807, 51808
 - 14:00-15:00 - 51445 51447 51484 Grupo 2
 - 17:10-18:10 - Grupo 06, 51607, 51752 51755 (alterado por P. Félix)
